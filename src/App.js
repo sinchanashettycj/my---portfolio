@@ -74,7 +74,7 @@ function App() {
         </div>
         <div className="skill-group">
           <h3>Data Analysis & Visualization</h3>
-          <p className="skill-list">Power BI • Excel • Data Cleaning • Dashboards</p>
+          <p className="skill-list">Power BI • Tableau • Excel • Data Cleaning • Dashboards</p>
           <p className="skill-desc">Transforming raw data into clear visualizations and actionable business insights</p>
        </div>
 
