@@ -173,16 +173,16 @@ function App() {
       <p className="cert-source">EDUCBA</p>
     </div>
     <div className="cert-card">
-      <h3>Fundamentals of Data Warehousing</h3>
-      <p className="cert-source">LearnQuest</p>
+      <h3>Google Data Analytics Professional Certificate</h3>
+      <p className="cert-source">Google</p>
     </div>
     <div className="cert-card">
       <h3>The Complete Python Bootcamp: From Zero to Hero in Python</h3>
       <p className="cert-source">Udemy</p>
     </div>
     <div className="cert-card">
-      <h3>Career Essentials in Generative AI</h3>
-      <p className="cert-source">Microsoft & LinkedIn</p>
+      <h3>AWS Cloud Practitioner Essentials</h3>
+      <p className="cert-source">Amazon Web Services</p>
     </div>
     <div className="cert-card">
       <h3>Deloitte Australia – Data Analytics Job Simulation</h3>
